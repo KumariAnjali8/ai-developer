@@ -1,4 +1,0 @@
-ChromaDB is a vector database used for storing and retrieving embeddings.
-Embeddings represent text as numerical vectors.
-RAG stands for Retrieval-Augmented Generation.
-RAG retrieves relevant information from a knowledge base and provides it as context to an LLM.

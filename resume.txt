@@ -1,0 +1,63 @@
+ANJALI KUMARI
++91 9798596424 | anjalisah844@gmail.com | LinkedIn | GitHub
+PROFESSIONAL SUMMARY
+MCA student and Software Development Intern with experience building full-stack features, integrating REST APIs, and debugging enterprise web
+applications. Skilled in Python, JavaScript, backend workflows, and databases, with project experience in LLM fine-tuning, retrieval-augmented
+generation, and AI-powered applications.
+EDUCATION
+Master of Computer Applications (MCA) – Cochin University of Science and Technology (CUSAT), Kerala, India2025–2027
+CGPA: 8.80
+Bachelor of Computer Applications (BCA) – Magadh Mahila College, Patna University, Bihar, India 2021–2024
+CGPA: 8.93
+EXPERIENCE
+Software Development Intern – Torque Digital (GO Console) May 2026–Present
+• Delivered 60+ tickets through 60+ merged PRs on a multi-tenant logistics SaaS platform using Node.js, Express, TypeORM, PostgreSQL,
+Next.js, React, and Tailwind CSS.
+• Delivered 15+ billing and payments features, including audit logs, notifications, spend/credit charts, transactions, billing settings, and ledger
+funding sources.
+• Implemented 10+ reseller hierarchy and multi-tenancy features, including hierarchy-aware APIs, billing access controls, sub-company
+management, and trackable licenses.
+• Delivered onboarding, license, and Metrc badge features end-to-end; built role-based navigation for Admin, Super Admin, Billing, and
+Manager roles.
+• Supported Metrc compliance across migrations, APIs, and UI; maintained 20+ Jest test files across billing, cancellation, licensing, driver, and
+warehouse workflows.
+Web Design Intern – AcmeGrade (Remote) Jan 2024–Apr 2024
+• Built responsive web pages using HTML, CSS, and JavaScript; tested UI flows and fixed cross-browser inconsistencies.
+PROJECTS
+LLM Fine-Tuning and Unlearning – Research Project Python, PyTorch, Hugging Face, PEFT/LoRA, Qwen
+• Experimented with parameter-efficient fine-tuning and machine-unlearning methods for transformer-based language models.
+• Implemented and compared Gradient Ascent and GradDiff, studying the trade-off between removing targeted information and retaining
+general model knowledge.
+• Developed an evaluation workflow using semantic similarity and key-fact checks to compare model responses before and after training; added
+checkpointing for resumable Google Colab runs.
+BabyShark – AI-Assisted Startup Collaboration Platform React, JavaScript, Node.js, MongoDB, Groq API
+• Built startup-planning workflows for idea development, roadmaps, license guidance, and progress tracking using form-driven UI and REST
+APIs.
+• Integrated the Groq LLM API for idea analysis and pitch refinement, with pitch publishing to an Explore feed.
+Teachers Connect – AI-Powered Learning Assistant Node.js, RAG, Llama, MongoDB
+• Developed a hackathon MVP concept to help bridge rural–urban teaching gaps through an AI-assisted learning experience.
+• Worked on a retrieval-augmented generation workflow using Llama and MongoDB to retrieve relevant context from a knowledge base and
+support learning queries.
+Civic Sense – Citizen Civic-Issue Reporting Platform Web Application, AI-Assisted Workflows
+• Developed a responsive, mobile-adaptable reporting flow with photo upload, location capture, and AI-generated descriptions.
+• Designed issue tracking with ward-based authority routing, status updates, escalation signals, and admin verification before resolved reports
+reach the community feed.
+Web Portal for Electoral Candidates PHP, MySQL, JavaScript, AJAX, jQuery
+• Built a web portal for electoral candidates to register, create profiles, and manage campaign information.
+• Used PHP and MySQL for data handling, with AJAX and jQuery for dynamic browser–server interactions.
+TECHNICAL SKILLS
+Programming: Python, JavaScript (ES6+), TypeScript, SQL, PHP, C, Java
+Frontend: React, HTML5, CSS3, Tailwind CSS, Responsive Design, Client-Side Routing
+Backend & APIs: Node.js, Express.js, REST APIs
+AI/ML: PyTorch, Hugging Face Transformers, PEFT/LoRA, QLoRA, RAG, LLM APIs, Sentence-Transformers
+Databases: PostgreSQL, MongoDB, MySQL, SQL
+Tools: Git, GitHub, Postman, Jest, React Testing Library, Docker, Linux, Figma, Browser DevTools, GitHub Copilot, v0
+Platforms: Linux, Windows, Web
+Soft Skills: Event Management, Writing, Public Speaking, Project Management
+HONORS AND AWARDS
+• Winner, HackQuest’25 National Hackathon, Rajagiri School of Engineering (2025).
+• Third Runner-Up, Coding Debugging, GATEWAY 2025 IT Fest, CHRIST University (2025).
+• Winner, Inter-Department PPT Presentation, Magadh Mahila College (2024).
+VOLUNTEER EXPERIENCE
+NSS Volunteer – Medical Camp, Kerala, India
+Assisted with registration, coordination, and logistical support for a community medical camp serving students in Kalamasseri
